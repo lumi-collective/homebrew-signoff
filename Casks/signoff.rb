@@ -1,6 +1,6 @@
 cask "signoff" do
-  version "0.4.0"
-  sha256 "f9673fd865c063868a87fe8deb4abac6bd3efb90f847a9c87e2cf0676dc82bb8"
+  version "0.5.0"
+  sha256 "5dfe9f3cac9bbbfd9c115bb4a5f79dc13d7605d1e6e2d67738c0fa96ffd6327b"
 
   url "https://github.com/lumi-collective/signoff/archive/refs/tags/v#{version}.tar.gz"
   name "Signoff"
